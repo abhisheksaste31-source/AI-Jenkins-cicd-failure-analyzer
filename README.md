@@ -169,7 +169,7 @@ Ollama API connectivity and TinyLlama inference were successfully tested from a 
 **Abhishek Saste** — Cloud & DevOps Enthusiast
 
 - 💻 [GitHub](https://github.com/abhisheksaste31-source)
-- 💼 [LinkedIn](https://www.linkedin.com/) — replace with your personal profile URL
+- 💼 [LinkedIn](https://www.linkedin.com/in/abhishek-saste)
 - 📂 [Project Repository](https://github.com/abhisheksaste31-source/AI-Jenkins-cicd-failure-analyzer)
 
 ---
